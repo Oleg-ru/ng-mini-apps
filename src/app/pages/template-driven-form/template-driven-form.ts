@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { FormsModule, NgForm } from '@angular/forms';
 import { User } from '../../user';
 
@@ -8,8 +8,18 @@ import { User } from '../../user';
   styleUrl: './template-driven-form.css',
   templateUrl: './template-driven-form.html',
 })
-export class TemplateDrivenForm {
-  iserObject: User = {};
+export class TemplateDrivenForm implements OnInit {
+  userObject: User = {};
+
+  ngOnInit() {
+    this.userObject = {
+      firstName: "lele",
+      lastName: "Pele",
+      email: 'example@mail.com',
+      password: '123456',
+      isCheck: true,
+    }
+  }
 
   onSubmit(userForm: NgForm) {
     console.log(userForm.value);

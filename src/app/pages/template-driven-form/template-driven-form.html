@@ -11,7 +11,7 @@
             type="text"
             name="firstName"
             placeholder="John"
-            [(ngModel)]="iserObject.firstName"
+            [(ngModel)]="userObject.firstName"
           />
         </div>
 
@@ -22,7 +22,7 @@
             type="text"
             name="lastName"
             placeholder="Doe"
-            [(ngModel)]="iserObject.lastName"
+            [(ngModel)]="userObject.lastName"
           />
         </div>
       </div>
@@ -34,7 +34,7 @@
           type="email"
           name="email"
           placeholder="john@example.com"
-          [(ngModel)]="iserObject.email"
+          [(ngModel)]="userObject.email"
         />
       </div>
 
@@ -45,12 +45,12 @@
           type="password"
           name="password"
           placeholder="Enter password"
-          [(ngModel)]="iserObject.password"
+          [(ngModel)]="userObject.password"
         />
       </div>
 
       <label class="checkbox-group">
-        <input type="checkbox" name="checkmeout" [(ngModel)]="iserObject.isCheck"/>
+        <input type="checkbox" name="checkmeout" [(ngModel)]="userObject.isCheck"/>
         <span>Check me out</span>
       </label>
 
