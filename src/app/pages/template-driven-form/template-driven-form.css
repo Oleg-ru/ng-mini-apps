@@ -153,6 +153,11 @@
   transform: translateY(0) scale(0.98);
 }
 
+.btn-login:disabled {
+  cursor: not-allowed;
+  background-color: rgb(124 122 122 / 0.46);
+}
+
 /* === Адаптив === */
 @media (max-width: 480px) {
   .login-card {

@@ -34,6 +34,10 @@ export class TemplateDrivenForm implements OnInit {
       isCheck: true,
     };
 
-    userForm.setValue(user)
+    userForm.setValue(user);
+  }
+
+  reset(userForm: NgForm) {
+    userForm.reset()
   }
 }

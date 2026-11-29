@@ -3,6 +3,10 @@
     <h1 class="login-title">Register</h1>
     <form class="login-form" #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
 
+      <div>
+        <p>Valid: {{userForm.valid}}</p>
+      </div>
+
       <div class="form-row">
         <div class="form-group">
           <label for="firstName">First Name</label>
@@ -12,6 +16,7 @@
             name="firstName"
             placeholder="John"
             [(ngModel)]="userObject.firstName"
+            required
           />
         </div>
 
@@ -54,8 +59,9 @@
         <span>Check me out</span>
       </label>
 
-      <button type="submit" class="btn btn-login">Register</button>
+      <button type="submit" class="btn btn-login" [disabled]="userForm.invalid">Register</button>
       <button class="btn btn-login" (click)="setValues(userForm)">Set Values</button>
+      <button class="btn btn-login" (click)="reset(userForm)">Reset Form</button>
     </form>
   </div>
 </div>
