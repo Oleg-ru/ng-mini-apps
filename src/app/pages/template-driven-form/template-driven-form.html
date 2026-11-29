@@ -50,11 +50,12 @@
       </div>
 
       <label class="checkbox-group">
-        <input type="checkbox" name="checkmeout" [(ngModel)]="userObject.isCheck"/>
+        <input type="checkbox" name="isCheck" [(ngModel)]="userObject.isCheck"/>
         <span>Check me out</span>
       </label>
 
       <button type="submit" class="btn btn-login">Register</button>
+      <button class="btn btn-login" (click)="setValues(userForm)">Set Values</button>
     </form>
   </div>
 </div>
