@@ -11,6 +11,7 @@ import { Signal } from './pages/signal/signal';
 import { Parent } from './pages/parent/parent';
 import { AngularForms } from './pages/angular-forms/angular-forms';
 import { TemplateDrivenForm } from './pages/template-driven-form/template-driven-form';
+import { Pipes } from './pages/pipes/pipes';
 
 export const routes: Routes = [
   {
@@ -70,6 +71,10 @@ export const routes: Routes = [
     canMatch: [dashboardMatchGuard],
     loadChildren: () =>
       import('./pages/dashboard/dashboard.routes').then((r) => r.DASHBOARD_ROUTES),
+  },
+  {
+    path: 'pages/pipes',
+    component: Pipes,
   },
   {
     path: '**',

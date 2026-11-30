@@ -1,0 +1,49 @@
+<h2>{{ title | uppercase }}</h2>
+
+<div>
+  @for (post of posts | async; track post.id) {
+    <p>{{ post.title }}</p>
+  }
+</div>
+
+<p>
+  {{ price | currency:'RUB' }}
+</p>
+<p>Date: {{ date | date:'d MMMM yyyy' }}</p>
+<p>Decimal: {{ price | number:'1.2-2' }}</p>
+<p>
+  I18nPlural pipe: {{
+    items | i18nPlural: {
+      '=0': 'No items',
+      '=1': 'One item',
+      'other': '# items'
+    }
+  }}
+</p>
+
+<p>
+  Gender: {{
+    gender | i18nSelect: {
+      male: 'Men',
+      female: 'Women',
+      other: 'Other'
+    }
+  }}
+</p>
+<div>
+  JSON
+  <pre>
+    {{ car | json }}
+  </pre>
+</div>
+
+<div>
+  @for (u of car | keyvalue; track u.key) {
+    <p>{{u.key}}:{{u.value}}</p>
+  }
+</div>
+
+<p>Percent: {{percent | percent}}</p>
+
+<p>Slice: {{title | slice: -5}}</p>
+
