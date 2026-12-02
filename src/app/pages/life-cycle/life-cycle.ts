@@ -1,4 +1,4 @@
-import { Component, input, OnChanges, SimpleChanges } from '@angular/core';
+import { Component, input, OnChanges, OnInit, SimpleChanges } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,7 +6,7 @@ import { Component, input, OnChanges, SimpleChanges } from '@angular/core';
   styleUrl: './life-cycle.css',
   templateUrl: './life-cycle.html',
 })
-export class LifeCycle implements OnChanges {
+export class LifeCycle implements OnChanges, OnInit {
   constructor() {
     console.log('0️⃣. Constructor');
   }
@@ -14,5 +14,13 @@ export class LifeCycle implements OnChanges {
 
   ngOnChanges(changes: SimpleChanges) {
     console.log('1️⃣. On change', changes['name']);
+  }
+
+  ngOnInit() {
+    console.log('2️⃣. On Init');
+  }
+
+  ngDoCheck() {
+    console.log('3️⃣. ngDoCheck');
   }
 }
