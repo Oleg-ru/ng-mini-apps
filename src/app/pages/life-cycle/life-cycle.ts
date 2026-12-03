@@ -1,4 +1,4 @@
-import { Component, input, OnChanges, OnInit, signal, SimpleChanges } from '@angular/core';
+import { Component, input, signal } from '@angular/core';
 import { DefaultStrategy } from '../default-strategy/default-strategy';
 import { OnPushStrategy } from '../on-push-strategy/on-push-strategy';
 
