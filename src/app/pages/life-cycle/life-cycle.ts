@@ -12,7 +12,7 @@ export class LifeCycle {
   count = signal(0);
 
   increment() {
-    this.count.update(prev => prev + 1);
+    this.count.update((prevCount) => prevCount + 1);
   }
 
   constructor() {
